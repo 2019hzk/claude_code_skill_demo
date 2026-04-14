@@ -20,3 +20,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - PDF 文件经过 8 个处理节点
 - MD 文件经过 7 个处理节点（跳过 pdf_to_md）
 - 进度条和日志时间线根据后端返回的状态实时更新
+
+
+
+我也不知道修改了什么，反正是修改了
